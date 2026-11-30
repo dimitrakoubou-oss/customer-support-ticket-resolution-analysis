@@ -22,5 +22,6 @@ Analysis of **8,469 customer support tickets** (with PII removed) using **Google
 2. **Manage Pending Tickets:** Set automated follow-ups or aging rules for `Pending Customer Response` tickets to prevent stagnation.
 3. **Improve CSAT (~2.99):** Pair resolution time tracking with quality reviews on closed tickets to address drivers of low ratings.
 
-##Dataset Source
-https://www.kaggle.com/datasets/suraj520/customer-support-ticket-dataset
+##Dataset & Source
+**Dataset:** Customer Support Tickets dataset (8,469 records, 16 columns; PII removed).
+**Source:** Publicly available dataset obtained from [Kaggle](https://www.kaggle.com/datasets/suraj520/customer-support-ticket-dataset) for educational and portfolio demonstration purposes.
