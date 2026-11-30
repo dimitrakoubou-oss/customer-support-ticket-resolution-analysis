@@ -5,7 +5,8 @@ Analysis of **8,469 customer support tickets** (with PII removed) using **Google
 
 ## Live Dashboard
 - **Tableau Public:** https://public.tableau.com/app/profile/dimitra.koumpourlioti/viz/CustomerSupportTicketResolution/Dashboard1#2
- ![Customer Support Dashboard] (dashboard.png)
+
+![Customer Support Dashboard](dashboard.png)
 ## Data Cleaning & Quality Checks (BigQuery)
 - Created a cleaned analytical table (`cleaned_tickets`) and standardized data types (`INT64`, `FLOAT64`, `DATE`, `TIMESTAMP`).
 - Identified **5,700 NULL values** in `Time to Resolution` and `Customer Satisfaction Rating`, corresponding **100%** to active tickets (`Pending Customer Response`: 2,881 | `Open`: 2,819), while `Closed` tickets (2,769) contain resolution/CSAT records.
@@ -20,3 +21,6 @@ Analysis of **8,469 customer support tickets** (with PII removed) using **Google
 1. **Audit High-Priority Escalation:** Review why `High` priority tickets take longer than lower-priority tickets and introduce clearer SLA alerts/routing rules.
 2. **Manage Pending Tickets:** Set automated follow-ups or aging rules for `Pending Customer Response` tickets to prevent stagnation.
 3. **Improve CSAT (~2.99):** Pair resolution time tracking with quality reviews on closed tickets to address drivers of low ratings.
+
+##Dataset Source
+https://www.kaggle.com/datasets/suraj520/customer-support-ticket-dataset
